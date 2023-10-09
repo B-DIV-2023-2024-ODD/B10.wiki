@@ -1,3 +1,4 @@
+# 2.1 Establishing Function
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
@@ -12,3 +13,4 @@
 |8|Opening and closing mechanism|
 |9|Alert sensor|
 |10|180 degree angle of opening and closing|
+## Function Tree
