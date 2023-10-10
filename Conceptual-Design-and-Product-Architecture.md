@@ -2,11 +2,11 @@
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
-|2|Sliding system|
+|2|folding system|
 |3|sense the temperature|
 |3|sense the humidity|
 |4|sense the LPG leak|
-|5|sliding lock|
+|5|folding lock|
 |5|automatic closer in emergency|
 |6|Temperature level can be maintain|
 |7|Solar Radiation can be control|
