@@ -14,3 +14,9 @@
 |9|Alert sensor|
 |10|180 degree angle of opening and closing|
 ## Function Tree
+
+         
+![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9f4e94cf-82c8-4e07-b482-2d5741c31780)
+                              
+ 
+
