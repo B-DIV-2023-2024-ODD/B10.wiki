@@ -16,7 +16,9 @@
 ## 2.2Function Tree
 
          
-![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9f4e94cf-82c8-4e07-b482-2d5741c31780)
+![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/58fd032a-fcda-4888-a0aa-ca9465fd0767)
+![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9c64f194-8543-4576-b5f8-63efd0d0867f)
+
 ## SUB-SYSTEMS IDENTIFIED
 1. Sensing and detection
 2. Opening Closing of window
