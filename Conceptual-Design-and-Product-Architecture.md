@@ -18,6 +18,9 @@
          
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/58fd032a-fcda-4888-a0aa-ca9465fd0767)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9c64f194-8543-4576-b5f8-63efd0d0867f)
+## 2.3Functional Clustering
+![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/b24b3760-bef7-4faf-b2cc-7c1f95cbfb9d)
+
 
 ## SUB-SYSTEMS IDENTIFIED
 1. Sensing and detection
