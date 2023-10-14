@@ -43,7 +43,11 @@
 |||![humidity sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f627b4ef-da9d-4589-b48d-2ae507ef358a)|![Rsensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a89c7be1-a0f8-43f0-961f-20b0ef9605b9)|![t h sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5af4cc97-07b8-4c02-88d9-6164cbb30ed9)|
 |07|Obstacle Detection Sensor|Ultrasonic sensor|Infrared sensor|LIDAR Sensor|
 |||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|
-|08|Energy saving|Dynamic tinting|Thermal insulation|
+|08|Energy saving|Dynamic tinting|Thermal insulation|Occupancy and light sensor|
+|||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|
+
+
+
 
 
 
