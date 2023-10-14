@@ -29,10 +29,12 @@
 ## ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |SI.No|Functions|Mean1|Mean2|Mean3|
 |-----|---------------|-----------------------|--------------------|-----------------------|
-|01||Aluminium|Wood|Stainless steel|
+|01|Window Material|Aluminium|Wood|Stainless steel|
 |||![1 aluminium](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/bfe1932d-ada3-4064-a026-eb147638009c)|![wood](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/aee89f0f-2767-4003-917e-0da6e5b274ca)|![steel](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/35528358-202c-4f37-9f5c-694c9788f3ec)
 |02|Window Glass Material|Glass|Plastic|Plastic Coated Glass|
 |||![glass](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/6f6d220d-31e4-49db-a7b1-8194f3dd3691)|![plastic](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20183851-9da9-4812-b784-c6b7ef088bb1)|![plastic glass](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/109af04d-d3b8-4d4d-a5fb-c3f72a46aff2)|
+|03|Rack Material|Iron|Plastic|Fibre|
+|||![iron](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2390fdfe-d6ad-4ba9-804b-516307d17180)|![images1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/99f95306-7a4e-4680-8657-162e07ad8629)|![fiber](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/985d9ab1-15c9-474f-9a97-b6d6d18ff9f9)|
 
 
 
