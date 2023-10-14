@@ -47,6 +47,15 @@
 |||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|
 |09|Motor type|DC geared|Servo Motor|Stepper|
 |||![dc](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8054baf6-921e-420c-a011-7346d200888a)|![s motor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/25e056de-855a-4fc8-a3c0-cd3730adcaab)|![stepper](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c43726b4-f3c6-4c18-8cd5-ef1a48995cdf)|
+|10|Alert Genration|Buzzer|LEDS|LCD Screen|
+|||![a1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/618f7730-8e6f-42be-b7b4-129eb7f4e660)|![a2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5f7f7486-9623-418a-9f2a-90c7645bce28)|![a3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d13ee44a-e615-49d9-baa7-4fa75e54c66f)|
+|11|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|
+|||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|
+
+
+
+
+
 
 
 
