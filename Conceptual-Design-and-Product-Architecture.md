@@ -37,7 +37,11 @@
 |||![iron](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2390fdfe-d6ad-4ba9-804b-516307d17180)|![images1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/99f95306-7a4e-4680-8657-162e07ad8629)|![fiber](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/985d9ab1-15c9-474f-9a97-b6d6d18ff9f9)|
 |04|Air Quality Sensor|MQ 4|Gas sensor|MQ 135|
 |||![MQ 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2cf4cde3-e3f7-42b9-912a-aa8c6753d5cf)|![MQ 4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/4aa7e0ca-a102-49bf-a5c9-1cc8e15bf39a)|![MQ 135](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/0d883371-feec-4918-b1ce-7542b8e94e48)|
-|05|Temperature Sensor|
+|05|Temperature Sensor|Thermocouple|Thermistor|Infrared sensor|
+|||![temp 1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/e03feaa4-32e7-4242-9958-2d7727ac83fc)|![temp 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20eeded6-aa14-48b1-b107-6f024ee18b44)|![temp 3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9d441f73-9cbe-4a7e-a825-bd1bca0a18fa)|
+|06|Humidity Sensor|Capacitive humidity sensor|Resistive humidity sensor|Thermal conductivity sensor|
+
+
 
 
 
