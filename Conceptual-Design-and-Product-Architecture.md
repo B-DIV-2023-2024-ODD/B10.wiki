@@ -40,6 +40,14 @@
 |05|Temperature Sensor|Thermocouple|Thermistor|Infrared sensor|
 |||![temp 1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/e03feaa4-32e7-4242-9958-2d7727ac83fc)|![temp 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20eeded6-aa14-48b1-b107-6f024ee18b44)|![temp 3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9d441f73-9cbe-4a7e-a825-bd1bca0a18fa)|
 |06|Humidity Sensor|Capacitive humidity sensor|Resistive humidity sensor|Thermal conductivity sensor|
+|||![humidity sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f627b4ef-da9d-4589-b48d-2ae507ef358a)|![Rsensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a89c7be1-a0f8-43f0-961f-20b0ef9605b9)|![t h sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5af4cc97-07b8-4c02-88d9-6164cbb30ed9)|
+|07|Obstacle Detection Sensor|Ultrasonic sensor|Infrared sensor|LIDAR Sensor|
+|||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|
+
+
+
+
+
 
 
 
