@@ -13,6 +13,7 @@
 |8|Opening and closing mechanism|
 |9|Alert sensor|
 |10|180 degree angle of opening and closing|
+|11|Obstacle sensor|
 ## 2.2Function Tree
 
          
