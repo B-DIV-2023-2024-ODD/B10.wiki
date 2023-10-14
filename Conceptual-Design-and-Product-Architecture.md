@@ -28,7 +28,10 @@
 3. Alerting System
 ## ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |SI.No|Functions|Mean1|Mean2|Mean3|
-|-----|--------|------|------|------|
+|-----|---------------|-----------------------|--------------------|-----------------------|
+|||Aluminium|Wood|Stainless steel|
+|||![1 aluminium](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/bfe1932d-ada3-4064-a026-eb147638009c)|![wood](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/aee89f0f-2767-4003-917e-0da6e5b274ca)|![steel](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/35528358-202c-4f37-9f5c-694c9788f3ec)
+
 
                               
  
