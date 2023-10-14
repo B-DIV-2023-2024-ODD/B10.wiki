@@ -45,6 +45,11 @@
 |||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|
 |08|Energy saving|Dynamic tinting|Thermal insulation|Occupancy and light sensor|
 |||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|
+|09|Motor type|DC geared|Servo Motor|Stepper|
+|||![dc](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8054baf6-921e-420c-a011-7346d200888a)|![s motor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/25e056de-855a-4fc8-a3c0-cd3730adcaab)|![stepper](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c43726b4-f3c6-4c18-8cd5-ef1a48995cdf)|
+
+
+
 
 
 
