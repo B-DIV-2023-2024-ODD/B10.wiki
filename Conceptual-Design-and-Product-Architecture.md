@@ -57,10 +57,10 @@
 # 6.2 Concept 2
 ![c2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c714a650-ef2a-4aaf-a50f-974cde23801e)
 # 6.3.a Concept 3
-Closed Window 
+## Closed Window 
 ![c3a](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/82cb0d1a-a303-40d5-a3f6-62df7dc26127)
 6.3.b Concept 3
-Open Window
+## Open Window
 ![c3b](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/7658ba1e-e6ec-429f-b189-f6e4d54c9334)
 
 
