@@ -14,20 +14,20 @@
 |9|Alert sensor|
 |10|180 degree angle of opening and closing|
 |11|Obstacle sensor|
-## 2.Function Tree
+## 2. Function Tree
 
          
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/58fd032a-fcda-4888-a0aa-ca9465fd0767)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9c64f194-8543-4576-b5f8-63efd0d0867f)
-## 3.Functional Clustering
+## 3. Functional Clustering
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/b24b3760-bef7-4faf-b2cc-7c1f95cbfb9d)
 
 
-## 4.SUB-SYSTEMS IDENTIFIED
+## 4. SUB-SYSTEMS IDENTIFIED
 1. Sensing and detection
 2. Opening Closing of window
 3. Alerting System
-## 5.ESTABLISHING MEANS-MORPHOLOGICAL CHART
+## 5. ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |SI.No|Functions|Mean1|Mean2|Mean3|
 |-----|---------------|-----------------------|--------------------|-----------------------|
 |01|Window Material|Aluminium|Wood|Stainless steel|
