@@ -1,4 +1,4 @@
-# 2.1 Establishing Function
+# 1. Establishing Function
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
@@ -14,20 +14,20 @@
 |9|Alert sensor|
 |10|180 degree angle of opening and closing|
 |11|Obstacle sensor|
-## 2.2Function Tree
+## 2.Function Tree
 
          
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/58fd032a-fcda-4888-a0aa-ca9465fd0767)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9c64f194-8543-4576-b5f8-63efd0d0867f)
-## 2.3Functional Clustering
+## 3.Functional Clustering
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/b24b3760-bef7-4faf-b2cc-7c1f95cbfb9d)
 
 
-## SUB-SYSTEMS IDENTIFIED
+## 4.SUB-SYSTEMS IDENTIFIED
 1. Sensing and detection
 2. Opening Closing of window
 3. Alerting System
-## 3.ESTABLISHING MEANS-MORPHOLOGICAL CHART
+## 5.ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |SI.No|Functions|Mean1|Mean2|Mean3|
 |-----|---------------|-----------------------|--------------------|-----------------------|
 |01|Window Material|Aluminium|Wood|Stainless steel|
@@ -52,8 +52,16 @@
 |||![a1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/618f7730-8e6f-42be-b7b4-129eb7f4e660)|![a2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5f7f7486-9623-418a-9f2a-90c7645bce28)|![a3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d13ee44a-e615-49d9-baa7-4fa75e54c66f)|
 |11|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|
 |||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|
-# 4.Concept 1
-
+# 6.1 Concept 1
+![c1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/cb6d4f18-eec3-454d-9e0a-75e5e70e73d8)
+# 6.2 Concept 2
+![c2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c714a650-ef2a-4aaf-a50f-974cde23801e)
+# 6.3.a Concept 3
+Closed Window 
+![c3a](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/82cb0d1a-a303-40d5-a3f6-62df7dc26127)
+6.3.b Concept 3
+Open Window
+![c3b](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/7658ba1e-e6ec-429f-b189-f6e4d54c9334)
 
 
 
