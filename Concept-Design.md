@@ -25,8 +25,20 @@
 |3|Portability|
 |4|Maintainence|
 |5|Cost|
-|2.|1|Power consumption|
-
-  
+|6|Power consumption|
+|7|Ease of use|
+|8|Portability|
+|9|Maintenence|
+|10|Cost|
+|11|Power consumption|
+|12|Ease of use|
+|13|Portability|
+|14|Maintenence|
+|15|Cost|
+|16|Power consumption|
+|17|Ease of use|
+|18|Portability|
+|19|Maintenence|
+|20|Cost| 
 
 
