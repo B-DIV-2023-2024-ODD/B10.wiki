@@ -20,7 +20,7 @@
 ## Task.3:Justification for the scores given
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
-|1.Power consumption|
+|1|Power consumption|
 |2|Ease of use|
 |3|Portability|
 |4|Maintainence|
