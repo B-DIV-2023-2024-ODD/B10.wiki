@@ -6,7 +6,7 @@
 |Portability|
 |Use of|
 |cost|
-Task.2:Write Pugh chart for the  4 alternative designs shown in figures
+## Task.2:Write Pugh chart for the  4 alternative designs shown in figures
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |----|----------|-------|---------|----------|----------|
 
