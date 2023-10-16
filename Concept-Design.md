@@ -2,5 +2,9 @@
 |objectives|Weights|
 |----|----------|
 |Safety|
+|Ease of use|
+|Portability|
+|Use of|
+|cost|
 
 
