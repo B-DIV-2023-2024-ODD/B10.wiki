@@ -21,6 +21,6 @@
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
 |1|Power consumption|
-  |Ease of use|Portability|Maintainence|Cost|
+  
 
 
