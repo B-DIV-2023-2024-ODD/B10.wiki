@@ -1,9 +1,9 @@
 ## Task.1:Assign weights to the Objectives
 |objectives|Weights|
 |----|----------|
-|Safety|9|
+|Safety|10|
 |Ease of use|7|
-|Portability|8|
+|Portability|9|
 |Use of|8|
 |cost|3|
 ## Task.2:Write Pugh chart for the  4 alternative designs shown in figures
