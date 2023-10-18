@@ -47,7 +47,7 @@
 |2|
 |3|
 |4|
-Activity 3:Interaction Details
+## Activity 3:Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4
 |----|--------|-----------|---------|
 |Spatial|
