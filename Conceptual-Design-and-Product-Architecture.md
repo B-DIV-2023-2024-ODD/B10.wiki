@@ -1,4 +1,4 @@
-# 1. Establishing Function
+## ## # 1. Establishing Function
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
@@ -62,6 +62,9 @@
 6.3.b Concept 3
 ## Open Window
 ![c3b](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/7658ba1e-e6ec-429f-b189-f6e4d54c9334)
+## concept 4
+![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2566f74b-d279-46fb-b9f0-8c710469284f)
+
 
 
 
