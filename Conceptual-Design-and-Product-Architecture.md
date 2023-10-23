@@ -28,8 +28,8 @@
 2. Opening Closing of window
 3. Alerting System
 ## 5. ESTABLISHING MEANS-MORPHOLOGICAL CHART
-|SI.No|Functions|Mean1|Mean2|Mean3|
-|-----|---------------|-----------------------|--------------------|-----------------------|
+|SI.No|Functions|Mean1|Mean2|Mean3|Mean4|
+|-----|---------------|-----------------------|--------------------|-----------------------|-----------------------|
 |01|Window Material|Aluminium|Wood|Stainless steel|
 |||![1 aluminium](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/bfe1932d-ada3-4064-a026-eb147638009c)|![wood](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/aee89f0f-2767-4003-917e-0da6e5b274ca)|![steel](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/35528358-202c-4f37-9f5c-694c9788f3ec)
 |02|Window Glass Material|Glass|Plastic|Plastic Coated Glass|
@@ -38,20 +38,20 @@
 |||![iron](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2390fdfe-d6ad-4ba9-804b-516307d17180)|![images1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/99f95306-7a4e-4680-8657-162e07ad8629)|![fiber](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/985d9ab1-15c9-474f-9a97-b6d6d18ff9f9)|
 |04|Air Quality Sensor|MQ 4|Gas sensor|MQ 135|
 |||![MQ 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2cf4cde3-e3f7-42b9-912a-aa8c6753d5cf)|![MQ 4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/4aa7e0ca-a102-49bf-a5c9-1cc8e15bf39a)|![MQ 135](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/0d883371-feec-4918-b1ce-7542b8e94e48)|
-|05|Temperature Sensor|Thermocouple|Thermistor|Infrared sensor|
-|||![temp 1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/e03feaa4-32e7-4242-9958-2d7727ac83fc)|![temp 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20eeded6-aa14-48b1-b107-6f024ee18b44)|![temp 3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9d441f73-9cbe-4a7e-a825-bd1bca0a18fa)|
-|06|Humidity Sensor|Capacitive humidity sensor|Resistive humidity sensor|Thermal conductivity sensor|
-|||![humidity sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f627b4ef-da9d-4589-b48d-2ae507ef358a)|![Rsensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a89c7be1-a0f8-43f0-961f-20b0ef9605b9)|![t h sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5af4cc97-07b8-4c02-88d9-6164cbb30ed9)|
+|05|Temperature Sensor|Thermocouple|Thermistor|Infrared sensor|LM35|
+|||![temp 1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/e03feaa4-32e7-4242-9958-2d7727ac83fc)|![temp 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20eeded6-aa14-48b1-b107-6f024ee18b44)|![temp 3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9d441f73-9cbe-4a7e-a825-bd1bca0a18fa)|![2 image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/79155faa-d6c4-4195-9a85-ab2029e23354)
+|06|Humidity Sensor|Capacitive humidity sensor|Resistive humidity sensor|Thermal conductivity sensor|DTH11|
+|||![humidity sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f627b4ef-da9d-4589-b48d-2ae507ef358a)|![Rsensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a89c7be1-a0f8-43f0-961f-20b0ef9605b9)|![t h sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5af4cc97-07b8-4c02-88d9-6164cbb30ed9)|![3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a63825aa-9f29-4f7a-bc24-6e5c4eda48e6)
 |07|Obstacle Detection Sensor|Ultrasonic sensor|Infrared sensor|LIDAR Sensor|
 |||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|
 |08|Energy saving|Dynamic tinting|Thermal insulation|Occupancy and light sensor|
 |||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|
-|09|Motor type|DC geared|Servo Motor|Stepper|
-|||![dc](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8054baf6-921e-420c-a011-7346d200888a)|![s motor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/25e056de-855a-4fc8-a3c0-cd3730adcaab)|![stepper](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c43726b4-f3c6-4c18-8cd5-ef1a48995cdf)|
+|09|Motor type|DC geared|Servo Motor|Stepper|77 DC Motor|
+|||![dc](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8054baf6-921e-420c-a011-7346d200888a)|![s motor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/25e056de-855a-4fc8-a3c0-cd3730adcaab)|![stepper](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c43726b4-f3c6-4c18-8cd5-ef1a48995cdf)|![5](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d2b9f911-bcbd-499f-8bce-77a492cbd7ad)
 |10|Alert Genration|Buzzer|LEDS|LCD Screen|
 |||![a1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/618f7730-8e6f-42be-b7b4-129eb7f4e660)|![a2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5f7f7486-9623-418a-9f2a-90c7645bce28)|![a3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d13ee44a-e615-49d9-baa7-4fa75e54c66f)|
-|11|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|
-|||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|
+|11|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|Gear pulley|
+|||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|![1image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9e9b5265-4019-4d6b-b167-3e7e3255651e)
 # 6.1 Concept 1
 ![c1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/cb6d4f18-eec3-454d-9e0a-75e5e70e73d8)
 # 6.2.a Concept 2
