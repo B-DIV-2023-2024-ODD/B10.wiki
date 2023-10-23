@@ -1,4 +1,4 @@
-##  1. Establishing Function
+## ## # 1. Establishing Function
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
@@ -42,10 +42,10 @@
 |||![temp 1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/e03feaa4-32e7-4242-9958-2d7727ac83fc)|![temp 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/20eeded6-aa14-48b1-b107-6f024ee18b44)|![temp 3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9d441f73-9cbe-4a7e-a825-bd1bca0a18fa)|![2 image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/79155faa-d6c4-4195-9a85-ab2029e23354)
 |06|Humidity Sensor|Capacitive humidity sensor|Resistive humidity sensor|Thermal conductivity sensor|DTH11|
 |||![humidity sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f627b4ef-da9d-4589-b48d-2ae507ef358a)|![Rsensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a89c7be1-a0f8-43f0-961f-20b0ef9605b9)|![t h sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5af4cc97-07b8-4c02-88d9-6164cbb30ed9)|![3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a63825aa-9f29-4f7a-bc24-6e5c4eda48e6)
-|07|Obstacle Detection Sensor|Ultrasonic sensor|Infrared sensor|LIDAR Sensor|
-|||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|
+|07|Obstacle Detection Sensor|Ultrasonic sensor|Infrared sensor|LIDAR Sensor|ky 032|
+|||![u sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/007ecd50-ef1b-4982-b92b-4501946f4da5)|![if sensor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d7b10c13-039e-44c4-8425-c10af5f501a7)|![l s](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a8ce7a1c-b4b0-4395-8965-b0a315a4c06b)|![7](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/234d3439-d0cb-478d-82cb-7b732adb73ef)
 |08|Energy saving|Dynamic tinting|Thermal insulation|Occupancy and light sensor|
-|||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|
+|||![energy1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a2708680-20bc-4e5a-8127-29ef70a40857)|![energy2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/5228867d-b21c-437f-909c-0b5846449106)|![energy3](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/46cb5a4d-0e39-4558-a9ea-b2cc01e60871)|![6](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c6eb0fc3-e1dc-43db-92f6-262cf96033cd)
 |09|Motor type|DC geared|Servo Motor|Stepper|77 DC Motor|
 |||![dc](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8054baf6-921e-420c-a011-7346d200888a)|![s motor](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/25e056de-855a-4fc8-a3c0-cd3730adcaab)|![stepper](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/c43726b4-f3c6-4c18-8cd5-ef1a48995cdf)|![5](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d2b9f911-bcbd-499f-8bce-77a492cbd7ad)
 |10|Alert Genration|Buzzer|LEDS|LCD Screen|
