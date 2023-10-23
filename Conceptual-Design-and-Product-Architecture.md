@@ -1,4 +1,4 @@
-## ## # 1. Establishing Function
+##  1. Establishing Function
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
