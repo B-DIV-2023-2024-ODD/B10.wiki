@@ -40,23 +40,23 @@
 |1|Power consumption|
 ||Ease of use|7|It is easy to use
 ||Portability|7|difficult to move since it is heavy
-||Maintainence|8|
-||Cost|5|
-|2|Power consumption|8|
-||Ease of use|7|
-||Portability|8|
-||Maintenence|8|
-||Cost|10|
-|3|Power consumption|0|
-||Ease of use|0|
-||Portability|0|
-||Maintenence|0|
-||Cost|0|
-|4|Power consumption|8|
-||Ease of use|6|
-||Portability|5|
-||Maintenence|7|
-||Cost| 
+||Maintainence|8|high maintenance
+||Cost|5|it does not contain more standard parts
+|2|Power consumption|8|less electricity consumed
+||Ease of use|7|light in weight
+||Portability|8|light in weight
+||Maintenence|8|high maintenance
+||Cost|10|fully semi automatic
+|3|Power consumption|0|Datum
+||Ease of use|0|Datum
+||Portability|0|Datum
+||Maintenence|0|Datum
+||Cost|0|Datum
+|4|Power consumption|8|fully automatic
+||Ease of use|6|heavy in weight
+||Portability|5|Contains many standard part which required
+||Maintenence|7|less maintenance
+||Cost| little bit more cost
 ### Activity 2.2:Subsystem List
 |SL.No|Subsystem|
 |----|-------|
