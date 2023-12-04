@@ -38,7 +38,7 @@
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
 |1|Power consumption|
-||Ease of use|7|It is easy to use
+||Ease of use|7|It is easy to us|
 ||Portability|7|difficult to move since it is heavy
 ||Maintainence|8|high maintenance
 ||Cost|5|it does not contain more standard parts
