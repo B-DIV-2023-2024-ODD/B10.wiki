@@ -38,24 +38,24 @@
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
 |1|Power consumption|
-||Ease of use||7|
-||Portability||7|
-||Maintainence|
-||Cost|
-|2|Power consumption|
-||Ease of use|
-||Portability|
-||Maintenence|
-||Cost|
-|3|Power consumption|
-||Ease of use|
-||Portability|
-||Maintenence|
-||Cost|
-|4|Power consumption|
-||Ease of use|
-||Portability|
-||Maintenence|
+||Ease of use|7|It is easy to use
+||Portability|7|difficult to move since it is heavy
+||Maintainence|8|
+||Cost|5|
+|2|Power consumption|8|
+||Ease of use|7|
+||Portability|8|
+||Maintenence|8|
+||Cost|10|
+|3|Power consumption|0|
+||Ease of use|0|
+||Portability|0|
+||Maintenence|0|
+||Cost|0|
+|4|Power consumption|8|
+||Ease of use|6|
+||Portability|5|
+||Maintenence|7|
 ||Cost| 
 ### Activity 2.2:Subsystem List
 |SL.No|Subsystem|
