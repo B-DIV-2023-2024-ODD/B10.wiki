@@ -38,8 +38,8 @@
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
 |1|Power consumption|
-||Ease of use|
-||Portability|
+||Ease of use||7|
+||Portability||7|
 ||Maintainence|
 ||Cost|
 |2|Power consumption|
