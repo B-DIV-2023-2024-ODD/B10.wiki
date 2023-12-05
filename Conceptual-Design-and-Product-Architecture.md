@@ -53,8 +53,8 @@
 |08|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|Gear pulley|
 |||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|![1image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9e9b5265-4019-4d6b-b167-3e7e3255651e)
 # 6.1 Concept 1
-![c1](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/cb6d4f18-eec3-454d-9e0a-75e5e70e73d8)
-# 6.2.a Concept 2
+WhatsApp Image 2023-12-05 at 08.19.10_cbb55caf
+# 6.2.a Concep!t 2
 ## Closed Window 
 ![c3a](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/82cb0d1a-a303-40d5-a3f6-62df7dc26127)
 6.2.b Concept 2
