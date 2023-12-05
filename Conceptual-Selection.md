@@ -43,10 +43,10 @@
 ||Maintainence|8|low maintenance
 ||Cost|10|it does not contain more standard parts
 |2|Power consumption|8|high electricity consumed
-||Ease of use|7|light in weight
+||Ease of use|7|difficult to use
 ||Portability|8|light in weight
-||Maintenence|8|high maintenance
-||Cost|10|fully semi automatic
+||Maintenence|7|high maintenance
+||Cost|7|fully semi automatic
 |3|Power consumption|0|Datum
 ||Ease of use|0|Datum
 ||Portability|0|Datum
