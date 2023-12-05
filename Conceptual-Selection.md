@@ -18,7 +18,7 @@
 ## Task.2:Pugh chart 
 |Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
 |----|----------|-------|---------|----------|----------|
-|Safety|10|++|+|--|+|
+|Safety|10|++|++|--|+|
 |Maintenance|8|+|+|--|+|
 |Ease of use|7|+|--|+|-|
 |Sensing|6|-|-|-|+|
@@ -30,7 +30,7 @@
 |Adaptibility|8|+|+|-|+|
 |Energy efficiency|10|+|-|+|-|
 |Use of standard parts|6|-|-|+|--|
-|cost|5|--|+|-|++|--|
+|cost|5|--|++|-|++|--|
 |Score(+)||85|68|57|72|
 |Score(-)||-54|-38|-43|
 |Total||21|34|33|
