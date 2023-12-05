@@ -1,5 +1,6 @@
 # Given
 Density of the acrylic sheet=1.15g/cm^3
+
 Mass of the DC motor=100gm
 # Calculation of acrylic sheet
 l=30cm
