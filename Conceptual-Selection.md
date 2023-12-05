@@ -37,12 +37,12 @@
 ## Task.3:Justification for the scores given
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
-|1|Power consumption|
+|1|Power consumption|7|less electricity consumed|
 ||Ease of use|7|It is easy to us|
-||Portability|7|difficult to move since it is heavy
-||Maintainence|8|high maintenance
+||Portability|7|light weight|
+||Maintainence|8|low maintenance
 ||Cost|5|it does not contain more standard parts
-|2|Power consumption|8|less electricity consumed
+|2|Power consumption|8|high electricity consumed
 ||Ease of use|7|light in weight
 ||Portability|8|light in weight
 ||Maintenence|8|high maintenance
