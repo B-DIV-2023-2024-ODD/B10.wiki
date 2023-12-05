@@ -22,7 +22,7 @@
 |Maintenance|8|+|+|--|++|
 |Ease of use|7|+|--|+|-|
 |Sensing|6|-|-|-|+|
-|Security|9|+|+|++|
+|Security|9|+|+|++|-|
 |Automated Operation|7|+|-|-|+|
 |Portable|9|+|-|+|-|
 |Reliabilty|8|--|+|-|++|
@@ -32,7 +32,7 @@
 |Use of standard parts|6|-|-|+|--|
 |cost|5|--|++|-|++|--|
 |Score(+)||85|70|57|73|
-|Score(-)||-54|-38|-43|
+|Score(-)||-38|-52|-70|-61|
 |Total||21|34|33|
 ## Task.3:Justification for the scores given
 |Design No.|Objective|Score Allocated|Justification for the Score|
