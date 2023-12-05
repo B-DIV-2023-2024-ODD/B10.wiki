@@ -23,12 +23,12 @@
 |Ease of use|7|+|--|+|-|
 |Sensing|6|-|-|-|+|
 |Security|9|+|+|++|
-|Automated Operation|7|++|-|-|+|
+|Automated Operation|7|+|-|-|+|
 |Portable|9|+|-|+|-|
 |Reliabilty|8|--|+|-|+|
-|Remote control|7|++|+|+|--|
+|Remote control|7|+|+|+|--|
 |Adaptibility|8|+|+|-|+|
-|Energy efficiency|10|++|-|+|-|
+|Energy efficiency|10|+|-|+|-|
 |Use of standard parts|6|-|-|+|--|
 |cost|5|--|+|-|++|--|
 |Score(+)||75|72|76|
