@@ -60,10 +60,10 @@
 ### Activity 2.2:Subsystem List
 |SL.No|Subsystem|
 |----|-------|
-|1|
-|2|
-|3|
-|4|
+|1|Sensing and detection
+|2|Opening closing window
+|3|Alerting System
+
 ## Activity 3:Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4
 |----|--------|-----------|---------|
