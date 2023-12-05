@@ -31,7 +31,7 @@
 |Energy efficiency|10|+|-|+|-|
 |Use of standard parts|6|-|-|+|--|
 |cost|5|--|+|-|++|--|
-|Score(+)||75|72|76|
+|Score(+)||85|72|76|
 |Score(-)||-54|-38|-43|
 |Total||21|34|33|
 ## Task.3:Justification for the scores given
