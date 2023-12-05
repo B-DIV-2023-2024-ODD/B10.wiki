@@ -53,19 +53,16 @@
 |08|Machanisum of opening and closing|Belt drive|Rack and pinion|Bar linkage|Gear pulley|
 |||![blet drive](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8b1f954b-2e2a-47cb-b966-162b562db457)|![rack](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/8f937cdc-c4c6-49fa-b1a9-b0ade22874be)|![4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/d393e115-5023-48ad-92f7-9e6c1ac7f18d)|![1image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/9e9b5265-4019-4d6b-b167-3e7e3255651e)
 # 6.1 Concept 1
-![WhatsApp Image 2023-12-05 at 08 19 10_09fe5192](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/b0b1073c-020e-4580-b66e-4c7cd5c99f3e)
-# 6.2.a Concept 2
-## Closed Window 
-![c3a](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/82cb0d1a-a303-40d5-a3f6-62df7dc26127)
-6.2.b Concept 2
-## Open Window
-![c3b](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/7658ba1e-e6ec-429f-b189-f6e4d54c9334)
-# Concept 3
+![WhatsApp Image 2023-12-05 at 08 41 12_c280d6f6](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/4cd86a3e-50ac-412f-9fe1-4aece8aebdec)
+
+# 6.2 Concept 2
+![WhatsApp Image 2023-12-05 at 08 19 19_47ba7fa2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/915fdddf-0f0a-4cb7-84ca-a65045a11888)
+
+
+# 6.3 Concept 3
 ![WhatsApp Image 2023-10-15 at 10 38 48_8ee265ac](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/a492ce8e-ed85-4e21-bc7a-fce8aca8065b)
-# concept 4
+# 6.4 concept 4
 ![image](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2566f74b-d279-46fb-b9f0-8c710469284f)
-
-
 
 
 
