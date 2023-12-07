@@ -21,25 +21,62 @@ v=7.5
 v=7.5cm^3
  
 Mass
+
  m=Density*Volume
+
  m=1.15*7.5
+
  m=8.625g
  
 # Total Mass
+
 T=mass of acrylic sheet+ Mass of 2 motors + mass of 2 wheels
+
 T=8.625+200+30*10^-3
+
 T=238.625kg
  
 Force Calculation
+
 F=umg
+
 F=1.15*8.625*9.8
+
 F=97.203kgm/s^2
+
 #  Force in  Newton
+
 F=97.203*9.806
+
 F=953.17N
 
 ## Torque
+
 T=F*r
+
 T=953.17*0.175
+
 T=166.8Nm
+
+Considering Safety Factor=166.8*1.5=250.2kg/cm
+
+Corresponding each motor rpm=60rpm
+
+## Power
+
+Arduino voltage=5v
+
+Current=Dc motor*2
+
+Current=200mA*2
+
+Power=V*I
+
+Power=5*400*10^-3
+
+Power=2W
+
+
+
+
 
