@@ -1,9 +1,14 @@
 # Given
 Density of the acrylic sheet=1.15g/cm^3
+
 Radius of the wheel=0.175cm
+
 Diameter of the wheel=0.35cm
+
 Mass of the DC motor=100gm
+
 Mass of the wheel=15gm
+
 # Calculation of acrylic sheet
 
 l=1.5cm
