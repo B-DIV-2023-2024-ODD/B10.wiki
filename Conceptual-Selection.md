@@ -67,27 +67,27 @@
 ## Activity 3:Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4
 |----|--------|-----------|---------|
-|Spatial|
-|Data|
-|Material|
+|Spatial|yes|--|--|
+|Data|--|--|yes|
+|Material|yes|yes|yes|
 
 |Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
 |----|--------|-----------|----------|
-|Spatial|
-|Data|
-|Material|
+|Spatial|--|--|--|
+|Data|yes|--|--|
+|Material|yes|--|yes|
 
 |Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
 |----|---------|----------|----------|
-|Spatial|
-|Data|
-|Material|
+|Spatial|--|yes|--|
+|Data|--|--|--|
+|Material|--|yes|yes|
 
 |Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
 |----|---------|---------|----------|
-|Spatial|
-|Data|
-|Material|
+|Spatial|yes|--|yes|
+|Data|--|yes|--|
+|Material|yes|yes|yes|
 
 
 
