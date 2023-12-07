@@ -1,6 +1,8 @@
 # Given
 Density of the acrylic sheet=1.15g/cm^3
 
+Density of the foam sheet=0.015g/cm^3
+
 Radius of the wheel=0.175cm
 
 Diameter of the wheel=0.35cm
@@ -32,14 +34,30 @@ Mass
  m=1.15*7.5
 
  m=8.625g
+
+Calculation of Foam Sheet
+
+v=pi*r^2
+
+v=3.142*0.0306
+
+v=96.1cm^3
+
+Mass
+
+m=density*volume
+
+m=0.015*96.1
+
+m=1.441kg
  
 # Total Mass
 
-T=mass of acrylic sheet+ Mass of 2 motors + mass of 2 wheels
+T=mass of acrylic sheet +Mass of foam sheet + Mass of 2 motors + mass of 2 wheels
 
-T=8.625+200+30*10^-3
+T=8.625+0.015+200+30*10^-3
 
-T=238.625kg
+T=238.64kg
  
 Force Calculation
 
