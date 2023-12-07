@@ -1,14 +1,14 @@
 # Given
 Density of the acrylic sheet=1.15g/cm^3
-Radius of the wheel=1.75mm
-Diameter of the wheel=3.5mm
+Radius of the wheel=0.175cm
+Diameter of the wheel=0.35cm
 Mass of the DC motor=100gm
 Mass of the wheel=15gm
 # Calculation of acrylic sheet
 
-l=2.5cm
+l=1.5cm
 
-w=2.0cm
+w=1cm
 
 h=1.5cm
 
@@ -19,3 +19,27 @@ V=lwh
 v=7.5
 
 v=7.5cm^3
+ 
+Mass
+ m=Density*Volume
+ m=1.15*7.5
+ m=8.625g
+ 
+# Total Mass
+T=mass of acrylic sheet+ Mass of 2 motors + mass of 2 wheels
+T=8.625+200+30*10^-3
+T=238.625kg
+ 
+Force Calculation
+F=umg
+F=1.15*8.625*9.8
+F=97.203kgm/s^2
+#  Force in  Newton
+F=97.203*9.806
+F=953.17N
+
+## Torque
+T=F*r
+T=953.17*0.175
+T=166.8Nm
+
