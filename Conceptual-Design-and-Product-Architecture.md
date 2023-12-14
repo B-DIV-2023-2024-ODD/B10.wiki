@@ -15,8 +15,6 @@
 |10|180 degree angle of opening and closing|
 |11|Obstacle sensor|
 ## 2. Function Tree
-
-         
 [TREE FUN.docx](https://github.com/B-DIV-2023-2024-ODD/B10/files/13672363/TREE.FUN.docx)
 
 ## 3. Functional Clustering
