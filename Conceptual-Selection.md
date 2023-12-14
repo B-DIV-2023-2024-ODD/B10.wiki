@@ -83,11 +83,7 @@
 |Data|--|--|--|
 |Material|--|yes|yes|
 
-|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
-|----|---------|---------|----------|
-|Spatial|yes|--|yes|
-|Data|--|yes|--|
-|Material|yes|yes|yes|
+
 
 
 
