@@ -16,8 +16,7 @@
 |11|Obstacle sensor|
 ## 2. Function Tree
 
-![Screenshot (8)](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/0576a7c9-a0b0-4252-8db3-f0c60e002a56)
-
+![Screenshot 2023-12-16 221118](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/c4fb8f59-1bd2-4281-8337-18a5c5e15bc6)
 
 
 ## 3. Functional Clustering
