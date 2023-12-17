@@ -18,24 +18,7 @@
 ## Task.2:Pugh chart 
 ![Screenshot 2023-12-17 213416](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/5a4df76e-70ed-4ff8-8063-12a9b007467a)
 
-|Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
-|----|----------|-------|---------|----------|----------|
-|Safety|10|++|++|-|+|
-|Maintenance|8|+|+|-|++|
-|Ease of use|7|+|--|+|-|
-|Sensing|6|-|-|-|+|
-|Security|9|+|+|++|-|
-|Automated Operation|7|+|-|-|+|
-|Portable|9|+|-|+|-|
-|Reliabilty|8|--|+|-|++|
-|Remote control|7|+|+|+|--|
-|Adaptibility|8|+|+|-|+|
-|Energy efficiency|10|+|-|+|-|
-|Use of standard parts|6|-|-|+|--|
-|cost|5|--|++|-|++|--|
-|Score(+)||85|70|57|73|
-|Score(-)||-38|-52|-52|-61|
-|Total||47|18|5|12|
+
 ## Task.3:Justification for the scores given
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
