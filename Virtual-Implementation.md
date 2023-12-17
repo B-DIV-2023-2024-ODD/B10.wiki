@@ -12,6 +12,7 @@
 ![SIDE](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f48d1740-45df-4760-88fb-266e11e7b022)
 
  # Circuit Implementation:
-![Screenshot (7)](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/9bde8af1-612d-4ae2-9399-241919d056cb)
+
+![Screenshot (7)](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/f5386596-d956-4fda-bf83-c28aea86a17a)
 
 
