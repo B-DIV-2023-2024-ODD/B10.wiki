@@ -16,7 +16,8 @@
 |Use of Standards|6|
 |cost|5|
 ## Task.2:Pugh chart 
-[obihhj.docx](https://github.com/B-DIV-2023-2024-ODD/B10/files/13696570/obihhj.docx)
+
+![Screenshot 2023-12-17 202838](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/587ed79e-bbdb-4695-be4c-6086359f0e4e)
 
 |Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
 |----|----------|-------|---------|----------|----------|
