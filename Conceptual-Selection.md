@@ -21,7 +21,8 @@
 
 ## Task.3:Justification for the scores given
 
-![Screenshot 2023-12-17 223641](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/6869d727-e94f-4f48-a072-3f7bb99c73e5)
+
+![Screenshot 2023-12-17 224026](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/e388dea3-0c46-4bf5-8bb9-7a12494e20d3)
 
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
