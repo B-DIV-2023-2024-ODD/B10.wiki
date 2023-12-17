@@ -20,6 +20,9 @@
 
 
 ## Task.3:Justification for the scores given
+
+![Screenshot 2023-12-17 223641](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/6869d727-e94f-4f48-a072-3f7bb99c73e5)
+
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----|----------|-------|--------------|
 |1|Power consumption|8|less electricity consumed|
