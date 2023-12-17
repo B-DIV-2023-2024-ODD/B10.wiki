@@ -57,6 +57,10 @@
 ||Portability|5|Contains many standard part which required
 ||Maintenence|7|less maintenance
 ||Cost|0| little bit more cost
+ # Task 4.Identification of Functions
+
+![Screenshot 2023-12-17 193435](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/0112afe9-8d13-4e44-8c7b-79f8e996aa12)
+
 ### Activity 2.2:Subsystem List
 |SL.No|Subsystem|
 |----|-------|
