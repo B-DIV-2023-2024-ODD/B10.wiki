@@ -17,7 +17,8 @@
 |cost|5|
 ## Task.2:Pugh chart 
 
-[Design Objectives.docx](https://github.com/B-DIV-2023-2024-ODD/B10/files/13696557/Design.Objectives.docx)
+[Design.Objectives.docx](https://github.com/B-DIV-2023-2024-ODD/B10/files/13696560/Design.Objectives.docx)
+
 
 
 
