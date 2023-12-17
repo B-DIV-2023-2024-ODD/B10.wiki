@@ -13,6 +13,7 @@
 
  # Circuit Implementation:
 
-![Screenshot (7)](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/f5386596-d956-4fda-bf83-c28aea86a17a)
+
+![circuit diagram](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/50bf2d0c-e57c-4730-baa7-1891eeb27ff7)
 
 
