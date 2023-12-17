@@ -24,28 +24,7 @@
 
 ![Screenshot 2023-12-17 224026](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/e388dea3-0c46-4bf5-8bb9-7a12494e20d3)
 
-|Design No.|Objective|Score Allocated|Justification for the Score|
-|----|----------|-------|--------------|
-|1|Power consumption|8|less electricity consumed|
-||Ease of use|7|It is easy to us|
-||Portability|8|light weight|
-||Maintainence|8|low maintenance
-||Cost|10|it does not contain more standard parts
-|2|Power consumption|8|high electricity consumed
-||Ease of use|7|difficult to use
-||Portability|8|light in weight
-||Maintenence|7|high maintenance
-||Cost|7|fully semi automatic
-|3|Power consumption|0|Datum
-||Ease of use|0|Datum
-||Portability|0|Datum
-||Maintenence|0|Datum
-||Cost|0|Datum
-|4|Power consumption|8|fully automatic
-||Ease of use|6|heavy in weight
-||Portability|5|Contains many standard part which required
-||Maintenence|7|less maintenance
-||Cost|0| little bit more cost
+
  # Task 4.Identification of Functions
 
 ![Screenshot 2023-12-17 193435](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/0112afe9-8d13-4e44-8c7b-79f8e996aa12)
