@@ -16,9 +16,10 @@
 |Use of Standards|6|
 |cost|5|
 ## Task.2:Pugh chart 
+"C:\Users\Shrushti\OneDrive\Desktop\Design Objectives.docx"
 
 
-[Design Objectives.docx](https://github.com/B-DIV-2023-2024-ODD/B10/files/13696547/Design.Objectives.docx)
+
 
 
 |Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
