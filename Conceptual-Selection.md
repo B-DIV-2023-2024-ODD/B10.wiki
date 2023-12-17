@@ -16,6 +16,9 @@
 |Use of Standards|6|
 |cost|5|
 ## Task.2:Pugh chart 
+
+
+
 |Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
 |----|----------|-------|---------|----------|----------|
 |Safety|10|++|++|-|+|
