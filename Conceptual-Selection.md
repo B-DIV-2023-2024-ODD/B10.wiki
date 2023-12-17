@@ -17,7 +17,7 @@
 |cost|5|
 ## Task.2:Pugh chart 
 
-![Screenshot 2023-12-17 202838](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/587ed79e-bbdb-4695-be4c-6086359f0e4e)
+![Screenshot 2023-12-17 212350](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/39968850-1651-4339-b85e-38e1bfc3c0bf)
 
 |Design Objectives|Weights|concept 1|concept 2|concept 3|concept 4|
 |----|----------|-------|---------|----------|----------|
