@@ -1,4 +1,5 @@
 # List of Components
 |Sl.No|Components|Quantity|Image|
 |-----|----------|---------|------|
-|1|Arduino|1|![Screenshot 2023-12-19 093616](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/62422144-44d6-41f8-8742-0bf210a06e0f)|
+|1|Arduino Uno|1|![Screenshot 2023-12-19 093616](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/62422144-44d6-41f8-8742-0bf210a06e0f)|
+|2|Stepper Motor|1|![Screenshot 2023-12-19 094129](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/4f900e4a-2637-4a1d-9c1d-3645bba0d537)
