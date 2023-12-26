@@ -28,14 +28,14 @@
 
 • height of the acrylic sheet: 0.004m
 
-VOLUME
+# VOLUME
 Length * Width * Height
 
 0.45 * 0.40 * 0.004
 
 0.00072m^3
 
-MASS
+# MASS
 Density * Volume
 
 1200 * 0.00072
