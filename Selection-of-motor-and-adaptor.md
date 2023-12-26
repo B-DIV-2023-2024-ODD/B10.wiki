@@ -44,3 +44,62 @@ Density * Volume
 
 # Calculation of Foam Sheet
 
+length of foam sheet=0.20m
+
+width of foam sheet=0.45m
+
+height of foam sheet=0.008m
+
+VOLUME
+length * width * height
+
+0.200.50.008
+
+0.00072m^3
+
+MASS
+MASS = DENSITY * VOLUME
+
+MASS = 62 * 0.00072
+
+MASS = 0.04464kg
+
+TOTAL MASS
+MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR
+
+0.864 + 0.04464 + 0.170
+
+1.0786kg
+
+FORCE CALCULATION
+F = umg
+
+F =  0.4 * 1.0786 * 9.8
+  
+F =  4.228kgm/s^2
+FORCE IN NEWTON
+FORCE * 9.8
+
+4.228 * 9.8
+
+41.434N
+TORQUE
+TORQUE = FORCE * RADIUS
+
+  T = 41.434 *2cm
+
+  T = 82.868*10^-2Nm
+CORRESPONDING EACH MOTOR RPM = 60rpm
+
+POWER
+AURDINO VOLTAGE: 5V
+
+CURRENT = DC MOTOR*1
+
+CURRENT = 100mA
+
+POWER = V * I = 5 * 100 = 500W
+
+Carbon footprint calculation
+
+
