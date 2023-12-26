@@ -31,7 +31,6 @@
 ## 5. ESTABLISHING MEANS-MORPHOLOGICAL CHART
 |SI.No|Functions|Mean1|Mean2|Mean3|Mean4|
 |-----|---------------|-----------------------|--------------------|-----------------------|-----------------------|
-
 |01|Air Quality Sensor|MQ 4|Gas sensor|MQ 135|CO2 Sensor|
 |||![MQ 2](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/2cf4cde3-e3f7-42b9-912a-aa8c6753d5cf)|![MQ 4](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/4aa7e0ca-a102-49bf-a5c9-1cc8e15bf39a)|![MQ 135](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/0d883371-feec-4918-b1ce-7542b8e94e48)|![9](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146052959/f289fdb1-70a0-4b95-8af9-6b50353a0e00)
 |02|Temperature Sensor|Thermocouple|Thermistor|Infrared sensor|LM35|
