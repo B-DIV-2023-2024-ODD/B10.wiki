@@ -21,7 +21,7 @@
 
 • Speed of the DC motor = 60rpm
 
-CALCULATION OF ACRYLIC SHEET
+# CALCULATION OF ACRYLIC SHEET
 • Length of the acrylic sheet: 0.45m
 
 • width of the acrylic sheet: 0.40m
