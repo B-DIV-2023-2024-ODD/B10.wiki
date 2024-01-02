@@ -75,26 +75,26 @@ MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR
 # FORCE CALCULATION
 F = umg
 
-F =  0.4 * 1.0786 * 9.8
+F =  0.4 * 2.15 * 9.8
   
-F =  4.228kgm/s^2
+F =  8.428kgm/s^2
 
 
 # FORCE IN NEWTON
 
 FORCE * 9.8
 
-4.228 * 9.8
+8.428 * 9.8
 
-41.434N
+82.59N
 
 # TORQUE
 
 TORQUE = FORCE * RADIUS
 
-  T = 41.434 *2cm
+  T = 82.5 *2cm
 
-  T = 82.868*10^-2Nm
+  T = 165*10^-2Nm
 
 
 CORRESPONDING EACH MOTOR RPM = 60rpm
