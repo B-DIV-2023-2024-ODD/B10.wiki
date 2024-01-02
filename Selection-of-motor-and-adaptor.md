@@ -5,7 +5,7 @@
 
 • density of the foam sheet = 0.015gcm^-3
 
-• Mass of the dc motor = 170gm
+• Mass of the stepper motor = 4.2kg
 
 • Length of the acrylic sheet = 0.45m
 
@@ -19,7 +19,7 @@
 
 • Breadth of the foam sheet=0.55m
 
-• Speed of the DC motor = 60rpm
+• Speed of the stepper motor = 100rpm
 
 # CALCULATION OF ACRYLIC SHEET
 • Length of the acrylic sheet: 0.45m
@@ -68,33 +68,33 @@ MASS = 1.116kg
 # TOTAL MASS
 MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR
 
-0.864 + 1.116 + 0.170
+0.864 + 1.116 + 0.100
 
-2.15kg
+2.08kg
 
 # FORCE CALCULATION
 F = umg
 
-F =  0.4 * 2.15 * 9.8
+F =  0.4 * 2.08 * 9.8
   
-F =  8.428kgm/s^2
+F =  8.153kgm/s^2
 
 
 # FORCE IN NEWTON
 
 FORCE * 9.8
 
-8.428 * 9.8
+8.153 * 9.8
 
-82.59N
+79.8N
 
 # TORQUE
 
 TORQUE = FORCE * RADIUS
 
-  T = 82.5 *2cm
+  T = 79.8 *2cm
 
-  T = 165*10^-2Nm
+  T = 159.6*10^-2Nm
 
 
 CORRESPONDING EACH MOTOR RPM = 60rpm
@@ -103,7 +103,7 @@ CORRESPONDING EACH MOTOR RPM = 60rpm
 
 AURDINO VOLTAGE: 5V
 
-CURRENT = DC MOTOR*1
+CURRENT = Stepper MOTOR*1
 
 CURRENT = 100mA
 
