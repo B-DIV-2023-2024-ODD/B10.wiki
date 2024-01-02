@@ -48,28 +48,29 @@ length of foam sheet=0.20m
 
 width of foam sheet=0.45m
 
-height of foam sheet=0.004m
+height of foam sheet=0.2m
 
 # VOLUME
 length * width * height
 
-0.200.50.008
+0.20*0.45*0.2
 
-0.00072m^3
+
+0.018m
 
 # MASS
 MASS = DENSITY * VOLUME
 
-MASS = 62 * 0.00072
+MASS = 62 * 0.018
 
-MASS = 0.04464kg
+MASS = 1.116kg
 
 # TOTAL MASS
 MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR
 
-0.864 + 0.04464 + 0.170
+0.864 + 1.116 + 0.170
 
-1.0786kg
+2.15kg
 
 # FORCE CALCULATION
 F = umg
