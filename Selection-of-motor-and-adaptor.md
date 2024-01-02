@@ -13,7 +13,7 @@
 
 • thickness of the acrylic sheet = 0.004m
 
-• thickness of the foam sheet=0.004m
+• thickness of the foam sheet=0.008m
 
 • length of the foam sheet-=0.20m
 
