@@ -41,19 +41,19 @@
 |----|--------|-----------|---------|
 |Spatial|yes|--|--|
 |Data|--|--|yes|
-|Material|yes|yes|yes|
+|Material|--|--|yes|
 
 |Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
 |----|--------|-----------|----------|
-|Spatial|--|--|--|
+|Spatial|yes|--|--|
 |Data|yes|--|--|
-|Material|yes|--|yes|
+|Material|--|--|yes|
 
 |Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
 |----|---------|----------|----------|
-|Spatial|--|yes|--|
-|Data|--|--|--|
-|Material|--|yes|yes|
+|Spatial|--|--|yes|
+|Data|--|--|yes|
+|Material|yes|--|--|
 
 
 
