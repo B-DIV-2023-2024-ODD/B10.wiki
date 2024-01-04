@@ -19,7 +19,7 @@
 
 • Breadth of the foam sheet=0.55m
 
-• Speed of the stepper motor = 100rpm
+• Speed of the stepper motor = 500rpm
 
 # CALCULATION OF ACRYLIC SHEET
 • Length of the acrylic sheet: 0.45m
@@ -68,33 +68,33 @@ MASS = 1.116kg
 # TOTAL MASS
 MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR
 
-0.864 + 1.116 + 0.100
+0.864 + 1.116 + 0.500
 
-2.08kg
+2.48kg
 
 # FORCE CALCULATION
 F = umg
 
-F =  0.4 * 2.08 * 9.8
+F =  0.4 * 2.48 * 9.8
   
-F =  8.153kgm/s^2
+F =  9.721kgm/s^2
 
 
 # FORCE IN NEWTON
 
 FORCE * 9.8
 
-8.153 * 9.8
+9.721 * 9.8
 
-79.8N
+95.26N
 
 # TORQUE
 
 TORQUE = FORCE * RADIUS
 
-  T = 79.8 *2cm
+  T = 95.26 *2cm
 
-  T = 159.6*10^-2Nm
+  T = 190.5*10^-2Nm
 
 
 CORRESPONDING EACH MOTOR RPM = 60rpm
