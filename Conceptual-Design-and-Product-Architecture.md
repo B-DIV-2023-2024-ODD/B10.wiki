@@ -2,18 +2,13 @@
 |SI.No|Function|
 |----|---------|
 |1|Semiautomatic|
-|2|folding system|
+|2|sliding system|
 |3|sense the temperature|
-|3|sense the humidity|
-|4|sense the LPG leak|
-|5|folding lock|
-|5|automatic closer in emergency|
-|6|Temperature level can be maintain|
-|7|Solar Radiation can be control|
-|8|Opening and closing mechanism|
-|9|Alert sensor|
-|10|180 degree angle of opening and closing|
-|11|Obstacle sensor|
+|4|sense the humidity|
+|5|sense the LPG leak|
+|6|automatic closer in emergency|
+|7|Opening and closing mechanism|
+|8|sense the water|
 ## 2. Function Tree
 
 ![Screenshot 2023-12-16 221118](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/c4fb8f59-1bd2-4281-8337-18a5c5e15bc6)
