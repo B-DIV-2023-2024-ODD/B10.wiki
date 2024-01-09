@@ -11,7 +11,8 @@
 |8|sense the water|
 ## 2. Function Tree
 
-![Screenshot 2023-12-16 221118](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/c4fb8f59-1bd2-4281-8337-18a5c5e15bc6)
+![Screenshot 2024-01-09 103418](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/64d7764b-8792-4335-a357-976fe79cc85f)
+
 
 
 ## 3. Functional Clustering
