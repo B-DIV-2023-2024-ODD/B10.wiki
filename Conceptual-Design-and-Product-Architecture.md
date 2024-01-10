@@ -17,7 +17,8 @@
 
 ## 3. Functional Clustering
 
-![Screenshot 2023-12-14 160935](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/3680a92f-2896-4ecc-a0a9-6ed0f81e2496)
+![Screenshot 2024-01-10 195317](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/108c6131-799a-4f63-97f0-5489d6fb86bb)
+
 
 
 ## 4. SUB-SYSTEMS IDENTIFIED
