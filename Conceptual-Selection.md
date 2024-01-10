@@ -43,12 +43,8 @@
 ![Screenshot 2024-01-10 231454](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/a49fd041-6812-4e18-8567-7bf73e371794)
 
 
+![Screenshot 2024-01-10 231744](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/2eb47499-82dc-46ea-96e6-d7f6efa2935c)
 
-|Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
-|----|---------|----------|----------|
-|Spatial|--|--|yes|
-|Data|--|--|yes|
-|Material|yes|--|--|
 
 
 
