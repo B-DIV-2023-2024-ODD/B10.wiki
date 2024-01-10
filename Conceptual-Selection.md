@@ -27,8 +27,8 @@
 
 
  # Task 4.Identification of Functions
+![Screenshot 2024-01-10 225450](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/b73d5b5e-8dcf-459d-b685-2b716ca50b1b)
 
-![Screenshot 2023-12-17 193435](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/0112afe9-8d13-4e44-8c7b-79f8e996aa12)
 
 ### Activity 2.2:Subsystem List
 |SL.No|Subsystem|
