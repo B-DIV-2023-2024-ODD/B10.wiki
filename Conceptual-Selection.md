@@ -22,7 +22,8 @@
 ## Task.3:Justification for the scores given
 
 
-![Screenshot 2023-12-17 224026](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/e388dea3-0c46-4bf5-8bb9-7a12494e20d3)
+![Screenshot 2024-01-10 185830](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/8548f1ec-9f8c-4703-b5b9-6fe5872c6988)
+
 
 
  # Task 4.Identification of Functions
