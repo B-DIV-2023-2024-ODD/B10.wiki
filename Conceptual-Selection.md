@@ -38,11 +38,8 @@
 |3|Alerting System
 
 ## Activity 3:Interaction Details
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4
-|----|--------|-----------|---------|
-|Spatial|yes|--|--|
-|Data|--|--|yes|
-|Material|--|--|yes|
+![Screenshot 2024-01-10 231351](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/a22840b3-5ea7-4e08-86d4-9448f2f4f1b4)
+
 
 |Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
 |----|--------|-----------|----------|
