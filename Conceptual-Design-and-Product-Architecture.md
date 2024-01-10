@@ -11,7 +11,7 @@
 |8|sense the water|
 ## 2. Function Tree
 
-![Screenshot 2024-01-09 103418](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/64d7764b-8792-4335-a357-976fe79cc85f)
+![Screenshot 2024-01-10 194316](https://github.com/B-DIV-2023-2024-ODD/B10/assets/146053327/4889094e-92ee-4666-a623-e6381d4e83ac)
 
 
 
