@@ -53,7 +53,7 @@ height of foam sheet=0.2m
 # VOLUME
 length * width * height
 
-0.20*0.45*0.2
+0.20* 0.45 *0.2
 
 
 0.018m
