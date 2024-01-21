@@ -9,7 +9,7 @@
 
 • Length of the acrylic sheet = 0.45m
 
-• Breadth of the acrylic sheet = 30.40m
+• Breadth of the acrylic sheet = 0.40m
 
 • thickness of the acrylic sheet = 0.004m
 
