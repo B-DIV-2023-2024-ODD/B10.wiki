@@ -5,7 +5,7 @@
 
 • density of the foam sheet = 0.015gcm^-3
 
-• Mass of the stepper motor =0.4kg
+• Mass of the stepper motor =400g
 
 • Length of the acrylic sheet = 0.45m
 
