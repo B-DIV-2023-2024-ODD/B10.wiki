@@ -53,7 +53,7 @@ height of foam sheet=0.2m
 # VOLUME
 length * width * height
 
-0.20* 0.45 *0.2
+0.20* 0.45 *0.20
 
 
 0.018m
@@ -92,9 +92,9 @@ FORCE * 9.8
 
 TORQUE = FORCE * RADIUS
 
-  T = 91.3 *2cm
+  T = 91.3 *0.02
 
-  T = 182.6*10^-2Nm
+  T = 1.82Nm
 
 
 CORRESPONDING EACH MOTOR RPM = 500rpm
