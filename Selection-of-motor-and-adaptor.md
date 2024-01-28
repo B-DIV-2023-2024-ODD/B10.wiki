@@ -17,7 +17,7 @@
 
 • length of the foam sheet-=0.20m
 
-• Breadth of the foam sheet=0.55m
+• Breadth of the foam sheet=0.45m
 
 • Speed of the stepper motor = 500rpm
 
