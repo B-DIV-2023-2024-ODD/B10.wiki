@@ -107,7 +107,7 @@ CURRENT = Stepper MOTOR*1
 
 CURRENT = 100mA
 
-POWER = V * I = 5 * 100 = 500W
+POWER = V * I = 5 * 100*10^3 = 5W
 
 # Carbon footprint calculation
 
