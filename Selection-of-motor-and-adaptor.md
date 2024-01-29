@@ -118,6 +118,6 @@ Yearly usage=0.003KW*365days =1.095KW
 
 Yearly Money spent=1.095KW*Rs6 =Rs 6.57
 
-Yearly carbon footprint=0.9125KWh*0.85kg =0.775625kg of co2
+Yearly carbon footprint=1.095KW*0.85kg =0.93kg of CO2
 
 
