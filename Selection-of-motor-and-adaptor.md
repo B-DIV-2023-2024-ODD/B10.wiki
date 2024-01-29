@@ -105,19 +105,18 @@ AURDINO VOLTAGE: 5V
 
 CURRENT = Stepper MOTOR*1
 
-CURRENT = 100mA
+CURRENT = 200mA
 
-POWER = V * I = 5 * 100*10^3 = 5W
+POWER = V * I = 5 * 200*10^-3 = 1W
 
 # Carbon footprint calculation
 
-Emission Factor=0.85 kg co2/KWh Electricity cost=6 Rs/KWh
 
-Total usage in a day=500mW*5h =2.5Wh=0.0025kWh
+Total usage in a day=3hrs*1W =0.003KW
 
-Yearly usage=0.0025KWh*365days =0.9125KWh
+Yearly usage=0.003KW*365days =1.095KW
 
-Yearly Money spent=0.9125KWh*Rs6 =Rs5.475
+Yearly Money spent=1.095KW*Rs6 =Rs 6.57
 
 Yearly carbon footprint=0.9125KWh*0.85kg =0.775625kg of co2
 
