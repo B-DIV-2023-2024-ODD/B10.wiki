@@ -7,7 +7,7 @@ Nut bolt|-|-|-|0.5|-|-|0.5|-|153 |76.5|
 L Clamp|-|-|-|-|0.28|7|1.96|-|153|299.88|
 
 
-## # Carbon footprint calculation
+##  Carbon footprint calculation
 
 
 Total usage in a day=3hrs*1W =0.003KW
